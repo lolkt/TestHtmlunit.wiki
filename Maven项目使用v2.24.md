@@ -1,4 +1,4 @@
-Welcome to the TestHtmlunit wiki!
+
 `dependency>
             <groupId>net.sourceforge.htmlunit</groupId>
             <artifactId>htmlunit</artifactId>
